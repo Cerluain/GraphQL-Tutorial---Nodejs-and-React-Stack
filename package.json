@@ -1,0 +1,20 @@
+{
+  "name": "graphql-tutorial---nodejs-and-react-stack",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Cerluain/GraphQL-Tutorial---Nodejs-and-React-Stack.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Cerluain/GraphQL-Tutorial---Nodejs-and-React-Stack/issues"
+  },
+  "homepage": "https://github.com/Cerluain/GraphQL-Tutorial---Nodejs-and-React-Stack#readme",
+  "description": ""
+}
